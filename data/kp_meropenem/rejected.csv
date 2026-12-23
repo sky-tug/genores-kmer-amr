@@ -1,0 +1,2 @@
+genome_id,label,reason,length,contigs,n50,ambiguous_ratio,gc
+573.15437,0,assembly length outside expected range,8747506,165,129197,0.0,0.5177

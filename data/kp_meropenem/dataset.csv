@@ -1,0 +1,201 @@
+genome_id,genome_name,antibiotic,label,length,contigs,n50,ambiguous_ratio,gc
+573.98677,Klebsiella pneumoniae G18000993,meropenem,1,5562181,98,230759,0.0,0.573
+573.98527,Klebsiella pneumoniae G18000257,meropenem,1,5442024,64,256329,0.0,0.5723
+573.66324,Klebsiella pneumoniae 26994_6#78,meropenem,1,5594425,76,369460,0.0,0.5713
+573.105805,Klebsiella pneumoniae J798,meropenem,1,5622829,85,200080,0.0,0.569
+573.97889,Klebsiella pneumoniae C-23,meropenem,1,5661802,135,319097,0.0,0.5706
+573.106028,Klebsiella pneumoniae R69,meropenem,1,5522593,68,437402,0.0,0.5715
+573.97937,Klebsiella pneumoniae CR-319,meropenem,1,5945217,206,201666,0.0,0.5695
+573.105822,Klebsiella pneumoniae JZ36,meropenem,1,5454355,88,294202,0.0,0.5716
+573.105774,Klebsiella pneumoniae J461,meropenem,1,5602525,88,323984,0.0,0.5708
+573.98004,Klebsiella pneumoniae CR-452,meropenem,1,5583903,105,211717,0.0,0.5725
+573.2026,Klebsiella pneumoniae strain 143500532,meropenem,1,5645972,95,203726,0.000243,0.5714
+573.29896,Klebsiella pneumoniae strain Kpngiani7132600,meropenem,1,5657897,110,225039,9.9e-05,0.5711
+573.24449,Klebsiella pneumoniae strain MUGSI_91,meropenem,1,5552958,98,356745,1.7e-05,0.5721
+573.105913,Klebsiella pneumoniae N425,meropenem,1,5825287,99,212420,0.0,0.566
+573.105589,Klebsiella pneumoniae ERR3891037,meropenem,1,5222079,112,285923,0.0,0.5745
+573.99217,Klebsiella pneumoniae G20001250,meropenem,1,5530258,91,369166,0.0,0.5726
+573.13206,Klebsiella pneumoniae KPN1216ec,meropenem,1,5553830,169,99647,0.0,0.5717
+573.98457,Klebsiella pneumoniae G18000725,meropenem,1,5962127,128,180498,0.0,0.5683
+573.66501,Klebsiella pneumoniae 27261_8#163,meropenem,1,5650908,138,260140,0.0,0.5705
+573.15489,Klebsiella pneumoniae strain 10315_6#8,meropenem,1,5868415,119,130110,0.0,0.5659
+573.97503,Klebsiella pneumoniae G18503162,meropenem,1,5399814,105,149608,0.0,0.5738
+573.98605,Klebsiella pneumoniae G18000588,meropenem,1,5738474,96,216488,0.0,0.5702
+573.66558,Klebsiella pneumoniae 29109_2#172,meropenem,1,5477577,58,314313,0.0,0.5729
+573.105529,Klebsiella pneumoniae ERR11752383,meropenem,1,5758350,96,200080,0.0,0.5675
+573.99053,Klebsiella pneumoniae G20000710,meropenem,1,5521425,76,306409,0.0,0.5726
+573.13819,Klebsiella pneumoniae KPN1986ec,meropenem,1,5518700,108,161193,0.0,0.5728
+573.98014,Klebsiella pneumoniae CR-472,meropenem,1,5578703,109,203719,0.0,0.5721
+573.24405,Klebsiella pneumoniae strain MUGSI_35,meropenem,1,5891800,224,217815,3.4e-05,0.5691
+573.105475,Klebsiella pneumoniae ERR11752326,meropenem,1,5845034,157,180858,0.0,0.5677
+573.105616,Klebsiella pneumoniae ERR3891064,meropenem,1,5517384,56,356201,0.0,0.5696
+573.13626,Klebsiella pneumoniae KPN1723ec,meropenem,1,5530218,86,129661,0.0,0.5717
+573.24404,Klebsiella pneumoniae strain MUGSI_34,meropenem,1,5454445,125,232772,0.0,0.5708
+573.99255,Klebsiella pneumoniae G20001379,meropenem,1,5461461,103,241563,0.0,0.5739
+573.13512,Klebsiella pneumoniae KPN1587ec,meropenem,1,5500320,97,141145,0.0,0.5725
+573.14225,Klebsiella pneumoniae KPN544ec,meropenem,1,5563756,111,177647,0.0,0.5718
+573.13110,Klebsiella pneumoniae KPN1106ec,meropenem,1,5511305,148,123111,0.0,0.5725
+573.46869,Klebsiella pneumoniae KP-7PI,meropenem,1,5835852,84,309832,0.0,0.566
+573.97895,Klebsiella pneumoniae C-34,meropenem,1,5624684,97,203669,0.0,0.5721
+573.98659,Klebsiella pneumoniae G18000916,meropenem,1,5681355,63,338956,0.0,0.5707
+573.97949,Klebsiella pneumoniae CR-359,meropenem,1,5547052,116,166152,0.0,0.5724
+573.98675,Klebsiella pneumoniae G18000995,meropenem,1,5641992,108,221823,0.0,0.5719
+573.1732,Klebsiella pneumoniae strain KpVA-14,meropenem,1,5749195,211,148011,3e-06,0.5713
+573.98053,Klebsiella pneumoniae CR-542,meropenem,1,5466359,73,223002,0.0,0.5724
+573.99103,Klebsiella pneumoniae G20000882,meropenem,1,5409224,92,306195,0.0,0.5734
+573.66510,Klebsiella pneumoniae 27322_4#59,meropenem,1,5600208,98,263078,0.0,0.5715
+573.66488,Klebsiella pneumoniae 27261_8#103,meropenem,1,5604192,87,263078,0.0,0.5715
+573.98651,Klebsiella pneumoniae G18000870,meropenem,1,5595531,82,328772,0.0,0.5725
+573.67225,Klebsiella pneumoniae ERR7221211,meropenem,1,5497496,163,157138,0.0,0.5727
+573.14382,Klebsiella pneumoniae KPN766ec,meropenem,1,5479066,122,137801,0.0,0.5722
+573.66534,Klebsiella pneumoniae 27322_4#127,meropenem,1,5602946,87,260008,0.0,0.5715
+573.14311,Klebsiella pneumoniae KPN680ec,meropenem,1,5465700,101,150414,0.0,0.5727
+573.14521,Klebsiella pneumoniae KPN954ec,meropenem,1,5517236,95,189918,0.0,0.5723
+573.66322,Klebsiella pneumoniae 26994_6#59,meropenem,1,5798178,114,230759,0.0,0.5698
+573.7029,Klebsiella pneumoniae strain AR_0005,meropenem,1,6426925,48,837278,0.0,0.5662
+573.13153,Klebsiella pneumoniae KPN1155ec,meropenem,1,5521088,170,122033,0.0,0.5721
+573.1999,Klebsiella pneumoniae strain 143500500,meropenem,1,5653266,96,203726,8.9e-05,0.5715
+573.105563,Klebsiella pneumoniae ERR3891012,meropenem,1,5562864,98,290694,0.0,0.5729
+573.46847,Klebsiella pneumoniae KP-20LU,meropenem,1,5830310,91,250812,0.0,0.5663
+573.56247,Klebsiella pneumoniae A10,meropenem,1,5918568,200,149791,0.000304,0.5638
+573.105783,Klebsiella pneumoniae J573,meropenem,1,5618515,61,240045,0.0,0.5696
+573.66296,Klebsiella pneumoniae 26975_5#31,meropenem,1,5336019,71,425649,0.0,0.5745
+573.2013,Klebsiella pneumoniae strain 143500540,meropenem,1,5674605,99,217870,7e-06,0.5716
+573.66400,Klebsiella pneumoniae 26994_8#77,meropenem,1,5575597,69,520341,0.0,0.5693
+573.14001,Klebsiella pneumoniae KPN262ec,meropenem,1,5297751,61,185992,0.0,0.5748
+573.98665,Klebsiella pneumoniae G18000957,meropenem,1,5594532,98,154590,0.0,0.5703
+573.98385,Klebsiella pneumoniae G18001040,meropenem,1,5614245,82,270158,0.0,0.5717
+573.24418,Klebsiella pneumoniae strain MUGSI_51,meropenem,1,5804127,176,164351,3.4e-05,0.5689
+573.98566,Klebsiella pneumoniae G18000413,meropenem,1,5413899,115,136866,0.0,0.5727
+573.24346,Klebsiella pneumoniae strain MUGSI_129,meropenem,1,5353842,105,209756,1.8e-05,0.5739
+573.13680,Klebsiella pneumoniae KPN1788ec,meropenem,1,5566977,138,115718,0.0,0.5719
+573.105759,Klebsiella pneumoniae J235,meropenem,1,5601338,82,331163,0.0,0.5708
+573.98548,Klebsiella pneumoniae G18000369,meropenem,1,5513393,79,267595,0.0,0.5732
+573.1729,Klebsiella pneumoniae strain KpVA-11,meropenem,1,5734591,179,109236,4e-06,0.5713
+573.98454,Klebsiella pneumoniae G18000685,meropenem,1,5622231,102,328407,0.0,0.5684
+573.106054,Klebsiella pneumoniae T197,meropenem,1,5651933,109,295587,0.0,0.5685
+573.24355,Klebsiella pneumoniae strain MUGSI_143,meropenem,1,5605071,140,141862,0.0,0.572
+573.105891,Klebsiella pneumoniae N1027,meropenem,1,5534735,106,249607,0.0,0.5706
+573.97907,Klebsiella pneumoniae C-52,meropenem,1,5637325,108,224048,0.0,0.5719
+573.24347,Klebsiella pneumoniae strain MUGSI_130,meropenem,1,5653536,146,237759,0.0,0.5714
+573.99288,Klebsiella pneumoniae PLHR91KPN_S9,meropenem,1,5613331,107,230759,0.0,0.572
+573.66512,Klebsiella pneumoniae 27322_4#55,meropenem,1,5495528,83,372030,0.0,0.5728
+573.14056,Klebsiella pneumoniae KPN322ec,meropenem,1,5385030,74,159217,0.0,0.574
+573.105859,Klebsiella pneumoniae M351,meropenem,1,5709798,92,200196,0.0,0.568
+573.99187,Klebsiella pneumoniae G20001152,meropenem,1,5554608,84,306409,0.0,0.5719
+573.14475,Klebsiella pneumoniae KPN896ec,meropenem,1,5820099,137,137334,0.0,0.5699
+573.106072,Klebsiella pneumoniae TK3,meropenem,1,5919772,100,214402,0.0,0.565
+573.98562,Klebsiella pneumoniae G18000398,meropenem,1,5832385,123,209517,0.0,0.5695
+573.66509,Klebsiella pneumoniae 27322_4#60,meropenem,1,5494547,83,372030,0.0,0.5728
+573.105772,Klebsiella pneumoniae J3,meropenem,1,5780344,129,162180,0.0,0.5657
+573.66153,Klebsiella pneumoniae ERR2109183,meropenem,1,5565625,98,208931,0.0,0.5726
+573.2000,Klebsiella pneumoniae strain 143500512,meropenem,1,5530126,83,270453,2e-05,0.5721
+573.98448,Klebsiella pneumoniae G18000384,meropenem,1,5701934,102,219116,0.0,0.5712
+573.14316,Klebsiella pneumoniae KPN685ec,meropenem,1,5435338,79,177647,0.0,0.5734
+573.98995,Klebsiella pneumoniae G20000527,meropenem,1,5509259,86,213510,0.0,0.5721
+573.14342,Klebsiella pneumoniae KPN716ec,meropenem,1,5484288,93,163965,0.0,0.5729
+573.105983,Klebsiella pneumoniae R128,meropenem,1,5800387,93,240045,0.0,0.567
+573.14407,Klebsiella pneumoniae KPN800ec,meropenem,1,5406544,76,177078,0.0,0.5738
+573.13715,Klebsiella pneumoniae KPN1852ec,meropenem,1,5551783,175,93827,0.0,0.5719
+573.24435,Klebsiella pneumoniae strain MUGSI_76,meropenem,1,5614095,164,119242,1.7e-05,0.5717
+573.98754,Klebsiella pneumoniae G18001147,meropenem,1,5559808,93,306409,0.0,0.5719
+573.66684,Klebsiella pneumoniae KP_NORM_BLD_115781,meropenem,0,5168117,35,368878,0.0,0.5747
+573.52317,Klebsiella pneumoniae C17,meropenem,0,5472477,433,23663,2e-05,0.5724
+573.14295,Klebsiella pneumoniae KPN635ec,meropenem,0,5621970,104,137394,0.0,0.5696
+573.13984,Klebsiella pneumoniae KPN240ec,meropenem,0,5564957,105,175654,0.0,0.571
+573.67167,Klebsiella pneumoniae KP_NORM_URN_2015_109056,meropenem,0,5214689,73,253085,0.0,0.5759
+573.14334,Klebsiella pneumoniae KPN707ec,meropenem,0,5543931,80,242822,0.0,0.5723
+573.13838,Klebsiella pneumoniae KPN2008ec,meropenem,0,5423589,104,149643,0.0,0.5725
+573.13532,Klebsiella pneumoniae KPN1611ec,meropenem,0,5536913,106,152407,0.0,0.5715
+573.14208,Klebsiella pneumoniae KPN522ec,meropenem,0,5483356,74,212564,0.0,0.572
+573.106151,Klebsiella pneumoniae KPB33,meropenem,0,5170159,50,412352,0.0,0.5761
+573.105977,Klebsiella pneumoniae R1185,meropenem,0,5588805,72,378880,0.0,0.5706
+573.98316,Klebsiella pneumoniae CS-887,meropenem,0,5339848,65,203089,0.0,0.5733
+573.13801,Klebsiella pneumoniae KPN1953ec,meropenem,0,5269941,60,224937,0.0,0.5759
+573.15373,Klebsiella pneumoniae strain KSB1_7J,meropenem,0,5354543,1,5354543,0.0,0.5712
+573.46065,Klebsiella pneumoniae INF261,meropenem,0,5599842,114,351043,0.0,0.5717
+573.67231,Klebsiella pneumoniae ERR7221218,meropenem,0,5470558,93,198447,0.0,0.5734
+573.5705,Klebsiella pneumoniae strain PB157,meropenem,0,5557785,27,3092770,3.4e-05,0.5726
+72407.580,Klebsiella pneumoniae subsp. pneumoniae strain 3189STDY5864893,meropenem,0,5762963,86,408515,0.00183,0.5673
+573.99208,Klebsiella pneumoniae G20001228,meropenem,0,5476863,34,486200,0.0,0.5742
+573.67031,Klebsiella pneumoniae KP_NORM_BLD_61453,meropenem,0,5493240,62,324852,0.0,0.5727
+573.99234,Klebsiella pneumoniae G20001306,meropenem,0,5543768,111,187706,0.0,0.5704
+573.13239,Klebsiella pneumoniae KPN1260ec,meropenem,0,5407650,93,145611,0.0,0.574
+573.98188,Klebsiella pneumoniae CS-189,meropenem,0,5520150,132,281121,0.0,0.5732
+573.66176,Klebsiella pneumoniae KP_NORM_BLD_2014_101814,meropenem,0,5421812,65,298508,0.0,0.5733
+573.66201,Klebsiella pneumoniae KP_NORM_URN_2015_109627,meropenem,0,5362604,85,205446,0.0,0.5742
+573.66196,Klebsiella pneumoniae KP_NORM_BLD_2009_61895,meropenem,0,5444908,74,212738,0.0,0.5719
+573.5827,Klebsiella pneumoniae strain F1-9-ERG1,meropenem,0,5432179,41,430850,0.000474,0.5731
+573.98963,Klebsiella pneumoniae G20000439,meropenem,0,5487800,79,262577,0.0,0.5729
+573.12999,Klebsiella pneumoniae 3234,meropenem,0,5569095,346,284697,0.0,0.572
+573.15361,Klebsiella pneumoniae strain INF322,meropenem,0,5684599,7,5356173,0.0,0.571
+573.97460,Klebsiella pneumoniae G18584179,meropenem,0,5539697,96,306558,0.0,0.5717
+573.98049,Klebsiella pneumoniae CR-530,meropenem,0,5676762,98,203668,0.0,0.5712
+573.5819,Klebsiella pneumoniae strain W1-4-ERY6(G),meropenem,0,5632086,62,447985,8.7e-05,0.5715
+573.15443,Klebsiella pneumoniae strain 10315_6#23,meropenem,0,5445811,70,221698,0.0,0.5711
+573.66975,Klebsiella pneumoniae KP_NORM_BLD_3080,meropenem,0,5458917,85,220115,0.0,0.5733
+573.13326,Klebsiella pneumoniae KPN1372ec,meropenem,0,5730744,135,129042,0.0,0.5676
+573.14381,Klebsiella pneumoniae KPN765ec,meropenem,0,5596591,108,133081,0.0,0.5702
+573.13825,Klebsiella pneumoniae KPN1992ec,meropenem,0,5635723,88,127914,0.0,0.5716
+573.67093,Klebsiella pneumoniae KP_NORM_BLD_62937,meropenem,0,5180193,43,270204,0.0,0.5759
+573.67193,Klebsiella pneumoniae ERR7221166,meropenem,0,5444015,55,481659,0.0,0.5723
+573.13147,Klebsiella pneumoniae KPN1149ec,meropenem,0,5509671,139,107861,0.0,0.5706
+573.13466,Klebsiella pneumoniae KPN1535ec,meropenem,0,5454865,86,176483,0.0,0.5717
+573.13925,Klebsiella pneumoniae KPN2106ec,meropenem,0,5670634,102,219400,0.0,0.5719
+573.14466,Klebsiella pneumoniae KPN886ec,meropenem,0,5370596,81,203838,0.0,0.5726
+573.14508,Klebsiella pneumoniae KPN940ec,meropenem,0,5393905,80,199664,0.0,0.5737
+573.106114,Klebsiella pneumoniae KPB151,meropenem,0,5257990,67,296192,0.0,0.5749
+573.14119,Klebsiella pneumoniae KPN397ec,meropenem,0,5490465,111,119272,0.0,0.5714
+573.13632,Klebsiella pneumoniae KPN172ec,meropenem,0,5391424,91,124029,0.0,0.5739
+573.66702,Klebsiella pneumoniae KP_NORM_BLD_116244,meropenem,0,5326992,64,269042,0.0,0.5729
+573.66772,Klebsiella pneumoniae KP_NORM_BLD_13375,meropenem,0,5505717,61,240030,0.0,0.5711
+573.5822,Klebsiella pneumoniae strain W2-13-ERG2,meropenem,0,5495535,41,437939,4.8e-05,0.5736
+573.66559,Klebsiella pneumoniae 29109_2#334,meropenem,0,5673987,138,240027,0.0,0.5709
+573.97515,Klebsiella pneumoniae G18584145,meropenem,0,5243011,70,210033,0.0,0.5754
+573.106091,Klebsiella pneumoniae KPB121,meropenem,0,5268177,62,264287,0.0,0.5764
+573.98252,Klebsiella pneumoniae CS-637,meropenem,0,5554819,110,172253,0.0,0.5706
+573.5672,Klebsiella pneumoniae strain PB366,meropenem,0,5507042,47,270903,0.00019,0.5731
+573.99043,Klebsiella pneumoniae G20000676,meropenem,0,5535205,118,248613,0.0,0.5711
+573.14536,Klebsiella pneumoniae KPN977ec,meropenem,0,5626289,114,142222,0.0,0.5713
+573.26256,Klebsiella pneumoniae strain 5012STDY7626376,meropenem,0,5439550,46,948970,0.000106,0.5719
+573.26299,Klebsiella pneumoniae strain 5012STDY7626418,meropenem,0,5431631,46,355308,0.000134,0.5721
+573.67232,Klebsiella pneumoniae ERR7221217,meropenem,0,5606396,43,812757,0.0,0.5726
+573.15442,Klebsiella pneumoniae strain 10315_6#22,meropenem,0,5469890,106,172950,0.0,0.5717
+573.12975,Klebsiella pneumoniae 3285,meropenem,0,5296732,437,195990,0.0,0.5735
+573.46085,Klebsiella pneumoniae INF356,meropenem,0,5343803,64,519391,0.0,0.5713
+573.13391,Klebsiella pneumoniae KPN144ec,meropenem,0,5588901,205,57506,0.0,0.5697
+573.13276,Klebsiella pneumoniae KPN1312ec,meropenem,0,5363895,86,177632,0.0,0.5739
+573.105816,Klebsiella pneumoniae J911,meropenem,0,5344686,50,655283,0.0,0.5739
+573.14116,Klebsiella pneumoniae KPN394ec,meropenem,0,5824681,148,137285,0.0,0.5696
+573.12900,Klebsiella pneumoniae 1,meropenem,0,5587484,429,250230,2e-06,0.5716
+573.106154,Klebsiella pneumoniae KPB34,meropenem,0,6133979,178,182306,0.0,0.5642
+573.106073,Klebsiella pneumoniae TK88,meropenem,0,5539715,93,355998,0.0,0.5717
+573.46107,Klebsiella pneumoniae KSB1_2I,meropenem,0,5465534,41,713230,0.0,0.5742
+573.14229,Klebsiella pneumoniae KPN550ec,meropenem,0,5566759,76,310510,0.0,0.5722
+573.106086,Klebsiella pneumoniae KPB117,meropenem,0,5294332,59,410552,0.0,0.5747
+573.98171,Klebsiella pneumoniae CS-1141,meropenem,0,5427262,71,275038,0.0,0.5728
+573.97456,Klebsiella pneumoniae G18584171,meropenem,0,5114944,31,997706,0.0,0.577
+573.66179,Klebsiella pneumoniae KP_NORM_BLD_2014_101655,meropenem,0,5413051,82,239795,0.0,0.5743
+573.66987,Klebsiella pneumoniae KP_NORM_BLD_52,meropenem,0,5433373,75,259977,0.0,0.5733
+573.13546,Klebsiella pneumoniae KPN162ec,meropenem,0,5411890,104,128544,0.0,0.5728
+573.13700,Klebsiella pneumoniae KPN1836ec,meropenem,0,5388912,78,160066,0.0,0.5737
+573.13701,Klebsiella pneumoniae KPN1839ec,meropenem,0,5403409,99,197265,0.0,0.5741
+573.66777,Klebsiella pneumoniae KP_NORM_BLD_13376,meropenem,0,5442428,60,297113,0.0,0.5718
+573.13185,Klebsiella pneumoniae KPN1193ec,meropenem,0,5519080,92,164313,0.0,0.5719
+573.106167,Klebsiella pneumoniae KPB53,meropenem,0,5270005,75,349993,0.0,0.5739
+573.106189,Klebsiella pneumoniae KPB81,meropenem,0,5399609,76,368146,0.0,0.5728
+573.67092,Klebsiella pneumoniae KP_NORM_BLD_63318,meropenem,0,5317937,46,444387,0.0,0.5745
+573.13198,Klebsiella pneumoniae KPN1207ec,meropenem,0,5637332,142,119525,0.0,0.569
+573.99284,Klebsiella pneumoniae PLHR71KPN_S6,meropenem,0,5510646,64,331541,0.0,0.5713
+573.13519,Klebsiella pneumoniae KPN1595ec,meropenem,0,5402864,87,146317,0.0,0.5735
+573.106056,Klebsiella pneumoniae T40,meropenem,0,5723698,81,240045,0.0,0.5679
+573.13857,Klebsiella pneumoniae KPN202ec,meropenem,0,5427162,72,205894,0.0,0.5738
+573.105737,Klebsiella pneumoniae H262,meropenem,0,5583663,89,240045,0.0,0.5696
+573.14026,Klebsiella pneumoniae KPN289ec,meropenem,0,5451046,77,172735,0.0,0.5732
+573.13262,Klebsiella pneumoniae KPN1283ec,meropenem,0,5476459,79,177647,0.0,0.5719
+573.13025,Klebsiella pneumoniae 3364,meropenem,0,5831508,302,252586,0.0,0.5667
+573.99059,Klebsiella pneumoniae G20000719,meropenem,0,5397899,54,319518,0.0,0.5717
+573.26254,Klebsiella pneumoniae strain 5012STDY7626372,meropenem,0,5360087,94,184342,7.7e-05,0.5736
+573.14376,Klebsiella pneumoniae KPN758ec,meropenem,0,5349611,50,186067,0.0,0.574
+573.14173,Klebsiella pneumoniae KPN462ec,meropenem,0,5427416,130,129663,0.0,0.5719
+573.66694,Klebsiella pneumoniae KP_NORM_BLD_116226,meropenem,0,5450940,161,141772,0.0,0.5733
