@@ -191,3 +191,11 @@ the three authors will agree one. If you want to build on it, open an issue.
 
 **This is a research and decision-support tool.** It does not diagnose, it does not recommend
 treatment, and it is not a medical device.
+
+## Ekip
+
+CENG461 dönem projesi ekibi:
+
+- Y. G. Akyol (@sky-tug)
+- R. Ghasemi (@RoujinaGh)
+- S. Orujova (@sema0rucova)
